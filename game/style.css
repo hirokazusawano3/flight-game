@@ -1,0 +1,13 @@
+html, body {
+  margin: 0; height: 100%; background: #141b33;
+  display: grid; place-items: center; overflow: hidden;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9; display: block;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55);
+}
+#status {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
